@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Chau+Philomene+One:ital@0;1&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pacifico&family=Pathway+Gothic+One&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 200px;
+    background-image: url("../images/storeimages/topbar-background.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+main {
+    height: 100%;
+    background-image: url("../images/storeimages/main-background.png");
+    background-size: cover;
+    background-position: center;
+}
+
+h2, p {
+    margin: 0;
+    padding: 0;
+}
+
+.body-separator {
+    height: 3px;
+    background-color: white;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    margin: 0px 4rem 0px 4rem;
+}
+
+.topbar-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.topbar-logo-title {
+    display: flex;
+    align-items: flex-center;
+    gap: 5px;
+}
+
+.topbar-logo img {
+    width: 45px;
+    align-self: flex-start;
+}
+
+.topbar-logo h2 {
+    font-family: Pacifico;
+    font-size: 35px;
+    height: 50px;
+    color: white;
+}
+
+.topbar-logo p {
+    color: white;
+    font-size: 23px;
+    letter-spacing: 5px;
+    margin-right: 29%;
+    font-family: "Pathway Gothic One";
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    gap: 3rem;
+}
+
+nav button {
+    border: 0px;
+    background-color: #746d9f;
+    font-family: "Permanent Marker", "Times New Roman";
+    color: white;
+    font-size: 30px;
+    padding: 0rem 2rem;
+    border-radius: 10px;
+    align-self: center;
+}
+
+nav button:hover {
+    background-color: #4F4A78;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: "Chau Philomene One", sans-serif;
+    font-size: 25px;
+    color: white;
+    margin-top: 3rem;
+    align-self: flex-start;
+}
+
+.yelling-cat-image {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    left: 50%;
+    bottom: -60px;
+    transform: translateX(-50%);
+}
+
+.yelling-cat-image img {
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.top-products {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 750px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4rem;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 30px;
+    border: 3px solid #3e444d;
+    width: 300px;
+    height: 500px;
+}
+
+.top-separator {
+    height: 2px;
+    background-color: #fff;
+}
+
+.card p {
+    font-family: "Chau Philomene One";
+    color: #fff;
+    font-size: 70px;
+}
+
+.card img {
+    border-radius: 20px;
+}

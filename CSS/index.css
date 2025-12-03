@@ -230,3 +230,7 @@ main {
     font-size: 37px;
     font-family: "Chau Philomene One", sans-serif;
 }
+
+#toggle-btn:hover {
+    background-color: #4F4A78;
+}
