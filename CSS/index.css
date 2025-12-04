@@ -234,3 +234,7 @@ main {
 #toggle-btn:hover {
     background-color: #4F4A78;
 }
+
+#toggle-btn:active {
+    background-color: #5E5885;
+}
